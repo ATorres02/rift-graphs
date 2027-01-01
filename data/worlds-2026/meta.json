@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T23:18:30Z",
+  "updatedAt": "2027-01-01T06:00:52Z",
   "tournamentId": "worlds-2026",
   "source": {
     "name": "Leaguepedia",
@@ -22,7 +22,7 @@
   "sources": {
     "lolesports": {
       "enabled": true,
-      "fetchedAt": "2026-12-31T23:18:54Z",
+      "fetchedAt": "2027-01-01T06:01:16Z",
       "matchedSeries": 46,
       "unmatchedEvents": 0,
       "error": null
